@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Más Allá de Quives</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#F8FAF5;
+    color:#444;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:700;
+    color:#5F8D6B;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#444;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#5F8D6B;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url('imagenes/casa.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#A8D5BA;
+    color:#2d4a35;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.titulo h2{
+    font-size:2.5rem;
+    color:#5F8D6B;
+}
+
+.titulo p{
+    color:#777;
+    margin-top:10px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.icon{
+    font-size:3rem;
+}
+
+.card h3{
+    margin:15px 0;
+    color:#5F8D6B;
+}
+
+.solucion{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.solucion img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.solucion-texto h3{
+    color:#5F8D6B;
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.actividades{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.actividad{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.actividad img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.actividad h3{
+    padding:15px 20px 5px;
+    color:#5F8D6B;
+}
+
+.actividad p{
+    padding:0 20px 20px;
+}
+
+.impacto{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.numero{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.numero h2{
+    font-size:3rem;
+    color:#5F8D6B;
+}
+
+footer{
+    background:#5F8D6B;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h2{
+    margin-bottom:10px;
+}
+
+@media(max-width:900px){
+
+    .hero h1{
+        font-size:2.8rem;
+    }
+
+    .solucion{
+        grid-template-columns:1fr;
+    }
+
+    nav ul{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">🌿 Más Allá de Quives</div>
+
+    <ul>
+        <li><a href="#problema">Problema</a></li>
+        <li><a href="#solucion">Solución</a></li>
+        <li><a href="#actividades">Actividades</a></li>
+        <li><a href="#impacto">Impacto</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Más Allá de Quives</h1>
+
+        <p>
+            Descubre nuevas experiencias, naturaleza, cultura y actividades
+            que convierten a Quives en un destino atractivo durante todo el año.
+        </p>
+
+        <a href="#actividades" class="btn">Explorar Actividades</a>
+
+    </div>
+
+</section>
+
+<section id="problema">
+
+    <div class="titulo">
+        <h2>¿Cuál es el problema?</h2>
+        <p>Situación actual del turismo en Santa Rosa de Quives</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📅</div>
+            <h3>Turismo Concentrado</h3>
+            <p>
+                La mayoría de visitantes llegan únicamente en fechas religiosas,
+                provocando una disminución significativa del turismo durante el resto del año.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>Pocas Alternativas</h3>
+            <p>
+                La escasa diversificación de actividades limita la permanencia
+                de los turistas y reduce las oportunidades económicas locales.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="solucion">
+
+    <div class="solucion">
+
+        <img src="imagenes/iglesia.jpg" alt="Iglesia de Quives">
+
+        <div class="solucion-texto">
+
+            <h3>Propuesta de Valor</h3>
+
+            <p>
+                Más Allá de Quives es una plataforma digital que promueve actividades
+                turísticas sostenibles para atraer visitantes durante todo el año.
+                La iniciativa conecta a turistas con experiencias de naturaleza,
+                gastronomía, artesanía y recreación, impulsando el desarrollo económico
+                de la comunidad local de manera responsable.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="actividades">
+
+    <div class="titulo">
+        <h2>Experiencias Destacadas</h2>
+        <p>Opciones para disfrutar Quives más allá de las festividades religiosas</p>
+    </div>
+
+    <div class="actividades">
+
+        <div class="actividad">
+            <img src="imagenes/senderismo.jpg" alt="Senderismo">
+            <h3>🥾 Senderismo</h3>
+            <p>Recorridos por senderos naturales y paisajes únicos de la zona.</p>
+        </div>
+
+        <div class="actividad">
+            <img src="imagenes/ciclismo.jpg" alt="Ciclismo">
+            <h3>🚴 Ciclismo Rural</h3>
+            <p>Rutas recreativas para descubrir los alrededores de Quives.</p>
+        </div>
+
+        <div class="actividad">
+            <img src="imagenes/artesania.jpg" alt="Artesanía">
+            <h3>🎨 Artesanía Local</h3>
+            <p>Talleres y exhibiciones que muestran el talento de los emprendedores locales.</p>
+        </div>
+
+        <div class="actividad">
+            <img src="imagenes/gastronomia.jpg" alt="Gastronomía">
+            <h3>🍽️ Gastronomía</h3>
+            <p>Descubre sabores tradicionales y productos típicos de la comunidad.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="impacto">
+
+    <div class="titulo">
+        <h2>Impacto Esperado</h2>
+        <p>Beneficios para turistas, emprendedores y la comunidad</p>
+    </div>
+
+    <div class="impacto">
+
+        <div class="numero">
+            <h2>+40%</h2>
+            <p>Turismo fuera de temporada</p>
+        </div>
+
+        <div class="numero">
+            <h2>+30%</h2>
+            <p>Mayor permanencia de visitantes</p>
+        </div>
+
+        <div class="numero">
+            <h2>+50%</h2>
+            <p>Visibilidad digital</p>
+        </div>
+
+        <div class="numero">
+            <h2>+35%</h2>
+            <p>Impulso a emprendimientos locales</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h2>🌿 Más Allá de Quives</h2>
+
+    <p>
+        Una propuesta para transformar el turismo estacional en oportunidades
+        sostenibles durante todo el año.
+    </p>
+
+</footer>
+
+</body>
+</html>
